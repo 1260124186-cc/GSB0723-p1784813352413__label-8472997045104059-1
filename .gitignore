@@ -16,6 +16,8 @@ dist/
 
 # Project specific
 backend/bankcheck.log
+backend/银行流水总表.xlsx
+backend/异常结果清单.xlsx
 # OS generated files
 .DS_Store
 .DS_Store?
